@@ -1,0 +1,32 @@
+# Data: download the SCANIA Component X files into data/ and keep them out of git
+data/*
+!data/README.md
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Trained models and generated artifacts
+models/*
+!models/README.md
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.mlflow
+
+# Notebook and Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
